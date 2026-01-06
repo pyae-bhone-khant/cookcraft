@@ -71,7 +71,7 @@ export default function Navbar() {
       </Link>
 
       <div className="flex gap-3 pt-2">
-        <Button className="bg-orange-600 hover:bg-orange-700 rounded-full w-full">Sign-up</Button>
+        <Button className="bg-orange-600   hover:bg-orange-700 rounded-full w-full">Sign-up</Button>
         <Button
           variant="outline"
           className="w-full text-orange-600 border-orange-600 hover:bg-orange-600 hover:text-white rounded-full"
